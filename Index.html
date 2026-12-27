@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Maham ❤️ | Forever Yours</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;color:white;text-align:center;
+ font-family:Georgia,serif;
+ background:linear-gradient(145deg,#210013,#741b43,#b94d70);
+ overflow-x:hidden
+}
+section{padding:65px 18px}
+.hero{
+ min-height:100vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ background:radial-gradient(circle,#8c3155,#300018 75%)
+}
+h1{font-size:clamp(38px,8vw,65px);color:#ffe0e8}
+h2{color:#ffd1df}
+p{font-size:18px;line-height:1.8}
+.heart{font-size:65px;animation:pulse 1.3s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.card{
+ max-width:750px;margin:25px auto;padding:25px;
+ border:1px solid #ffffff50;border-radius:22px;
+ background:#ffffff17;backdrop-filter:blur(8px)
+}
+button{
+ padding:15px 27px;border:0;border-radius:30px;
+ background:#ffd5df;color:#701638;
+ font-size:17px;cursor:pointer;margin:12px
+}
+button:hover{transform:scale(1.06)}
+.gallery{
+ max-width:950px;margin:auto;
+ display:grid;grid-template-columns:repeat(2,1fr);gap:12px
+}
+.gallery img{
+ width:100%;height:230px;object-fit:cover;
+ border-radius:15px;border:2px solid #ffd5df
+}
+.timeline{max-width:650px;margin:auto;text-align:left}
+.timeline div{
+ padding:15px;margin:15px 0;
+ border-left:3px solid #ffd5df;
+ background:#ffffff17;border-radius:10px
+}
+#surprise{display:none}
+footer{padding:30px;color:#ffd5df}
+.floating{
+ position:fixed;bottom:-30px;
+ animation:rise 7s linear infinite;pointer-events:none
+}
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+@media(min-width:650px){
+ .gallery{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<section class="hero">
+ <div class="heart">❤️</div>
+ <h1>Happy Anniversary</h1>
+ <h2>My Beautiful Maham 💍</h2>
+ <p>16 February 2024<br>
+ The day our forever began.</p>
+ <p>Three years of love, memories and togetherness.</p>
+ <button onclick="go('letter')">Open My Love Letter 💌</button>
+</section>
+
+<!-- LOVE LETTER -->
+<section id="letter">
+ <h2>My Dearest Maham ❤️</h2>
+ <div class="card">
+  <p>
+  My love, my Maham,
+  <br><br>
+  On 16 February 2024, I started the most beautiful
+  journey of my life. I found not just a wife,
+  but my best friend, my happiness and my home.
+  <br><br>
+  Every day with you is a blessing. Even when
+  distance keeps us apart, you are always in my
+  heart and in my thoughts.
+  <br><br>
+  Thank you for standing beside me, for your love,
+  your patience and for making our little family
+  so special.
+  <br><br>
+  I cannot promise that every day will be perfect,
+  but I promise to keep choosing you, loving you
+  and holding your hand through every journey.
+  <br><br>
+  I would choose you in every lifetime.
+  <br><br>
+  <strong>I LOVE YOU FOREVER, MAHAM! ❤️</strong>
+  </p>
+  <h2>Forever Yours,<br>Faisal 💋</h2>
+ </div>
+</section>
+
+<!-- PHOTO ALBUM -->
+<section>
+ <h2>Our Beautiful Memories 📸</h2>
+ <p>Every picture tells a story of our love.</p>
+ <div class="gallery">
+  <img src="photos/photo1.jpg" alt="Wedding memory">
+  <img src="photos/photo2.jpg" alt="Our special day">
+  <img src="photos/photo3.jpg" alt="Beautiful memories">
+  <img src="photos/photo4.jpg" alt="Together forever">
+  <img src="photos/photo5.jpg" alt="Family memory">
+  <img src="photos/photo6.jpg" alt="Our happiness">
+ </div>
+ <p><i>More memories to create, more moments to cherish. ❤️</i></p>
+</section>
+
+<!-- OUR STORY -->
+<section>
+ <h2>Our Love Story 💑</h2>
+ <div class="timeline">
+  <div>
+   <h3>❤️ 16 February 2024</h3>
+   <p>The beginning of our forever journey.</p>
+  </div>
+  <div>
+   <h3>💍 Our Wedding</h3>
+   <p>Two hearts, one promise, one beautiful life.</p>
+  </div>
+  <div>
+   <h3>👨‍👩‍👦 Our Little Family</h3>
+   <p>Our greatest blessing and our sweetest memories.</p>
+  </div>
+  <div>
+   <h3>♾️ Forever Together</h3>
+   <p>Our story continues with endless love.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SPECIAL SURPRISE -->
+<section>
+ <h2>A Little Surprise For You 🎁</h2>
+ <p>Maham, I have one more thing to tell you...</p>
+ <button onclick="surprise()">Tap To Open ❤️</button>
+ <div class="card" id="surprise">
+  <div class="heart">💖</div>
+  <h2>You Are My Forever!</h2>
+  <p>
+   No matter how many miles separate us,
+   my heart will always belong to you.
+   <br><br>
+   You are my favourite person,
+   my greatest blessing and my forever love.
+   <br><br>
+   Thank you for being my wife and
+   the mother of our beautiful little family.
+   <br><br>
+   I love you more than words can explain.
+  </p>
+  <h1>❤️ MAHAM ❤️</h1>
+  <h2>Forever & Always ♾️</h2>
+  <p>With all my love,<br>Faisal</p>
+ </div>
+</section>
+
+<footer>
+ Made with endless love, especially for Maham ❤️
+ <p>16.02.2024 – Forever ♾️</p>
+</footer>
+
+<script>
+function go(id){
+ document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+function surprise(){
+ document.getElementById("surprise").style.display="block";
+ go("surprise");
+ for(let i=0;i<45;i++){
+  let h=document.createElement("div");
+  h.className="floating";
+  h.innerHTML=["❤️","💕","💖","🌹"][Math.floor(Math.random()*4)];
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7500);
+ }
+}
+</script>
+
+</body>
+</html>
